@@ -2,6 +2,8 @@
 To use JadGens API you just have to get the MachinesAPI class which can be obtained using `MachinesAPI.getInstance()` static method!
 The rest is just digging through the Javadocs!
 
+Some examples:
+
 ### Get the machines of JadGens and disable them all.
 
 ```java
