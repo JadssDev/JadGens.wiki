@@ -5,8 +5,9 @@ The rest is just digging through the Javadocs!
 Some examples:
 
 -----------
-Quick note before the examples:
-MachineInstance defines the instance of the machine, this is, the actions of it.\n
+**Quick note**
+MachineInstance defines the instance of the machine, this is, the actions of it.
+
 Machine controls the information about the Machine, like it's owner and others!
 -----------
 
