@@ -9,6 +9,7 @@ Some examples:
 MachineInstance defines the instance of the machine, this is, the actions of it.
 
 Machine controls the information about the Machine, like it's owner and others!
+
 -----------
 
 ### Get the machines of JadGens and disable them all.
